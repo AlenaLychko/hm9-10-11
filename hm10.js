@@ -44,11 +44,11 @@ startBtn.addEventListener("click", function () {
   let seconds = Number(document.getElementById("time").value);
 
   if (!seconds) {
-    alert("Введи число!");
+    alert("enter a number!");
     return;
   }
 
   setInterval(function () {
-    alert("Час вийшов!");
+    alert("time is up");
   }, seconds * 1000);
 });
